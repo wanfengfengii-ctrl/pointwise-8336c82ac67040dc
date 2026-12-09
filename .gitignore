@@ -15,3 +15,6 @@ credentials.json
 *token*.json
 *.pem
 *.key
+
+# 生成的采集卡镜像（每卡 8 MiB+，由 setup 入口重建）
+cards/

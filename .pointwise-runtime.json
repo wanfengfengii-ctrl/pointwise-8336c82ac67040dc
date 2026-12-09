@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [
+    ["python3", "-B", "-m", "uwcard", "setup", "--dir", "cards"]
+  ],
+  "verify": ["python3", "-B", "-m", "uwcard", "verify"],
+  "demo": ["python3", "-B", "-m", "uwcard", "demo", "--dir", "cards"]
+}
